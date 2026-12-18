@@ -1,0 +1,106 @@
+<?xml version="1.0"?>
+
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:macro name="default_camera_lightweight" params="namespace parent_link suffix *origin">
+        <xacro:regular_camera_plugin_macro
+        namespace="${namespace}"
+        suffix="${suffix}"
+        parent_link="${parent_link}"
+        topic="camera"
+        mass="0.001"
+        update_rate="20"
+        hfov="1.5125"
+        width="640"
+        height="480"
+        stddev="0.0"
+        scale="0.4">
+        <inertia ixx="0.00001" ixy="0.0" ixz="0.0" iyy="0.00001" iyz="0.0" izz="0.00001" />
+        <xacro:insert_block name="origin" />
+        </xacro:regular_camera_plugin_macro>
+    </xacro:macro>
+
+    <xacro:macro name="no_collision">
+        <collision>
+            <geometry>
+                <cylinder length="${0.000001}" radius="${0.000001}" />
+            </geometry>
+            <origin xyz="0 0 0" rpy="0 ${0.5*pi} 0"/>
+        </collision>
+    </xacro:macro>
+
+    <xacro:macro name="default_echosounder" params="namespace parent_link *origin suffix">
+        <xacro:echosounder_plugin_macro
+            namespace="${namespace}"
+            suffix="${suffix}"
+            parent_link="${parent_link}"
+            update_rate="7"
+            topic="echosounder"
+            scale="0.1">
+            <xacro:insert_block name="origin" />
+        </xacro:echosounder_plugin_macro>
+    </xacro:macro>
+
+    <xacro:macro name="echosounder_plugin_macro"
+                 params="namespace suffix parent_link topic scale *origin update_rate">
+
+        <link name="${namespace}/echosounder${suffix}_link">
+            <inertial>
+                <mass value="0.001" />  <!-- [kg] -->
+                <origin xyz="0 0 0" rpy="0 0 0" />
+                <inertia ixx="0.000000017" ixy="0" ixz="0" iyy="0.000000017" iyz="0" izz="0.000000017" />
+            </inertial>
+            <visual>
+                <geometry>
+                    <mesh filename="file://$(find uuv_sensor_ros_plugins)/meshes/dvl.dae" scale="${scale} ${scale} ${scale}"/>
+                </geometry>
+            </visual>
+            <xacro:no_collision/>
+        </link>
+
+        <joint name="${namespace}/echosounder${suffix}_joint" type="revolute">
+            <xacro:insert_block name="origin" />
+            <parent link="${parent_link}" />
+            <child link="${namespace}/echosounder${suffix}_link" />
+            <limit upper="0" lower="0" effort="0" velocity="0" />
+            <axis xyz="1 0 0"/>
+        </joint>
+
+        <gazebo reference="${namespace}/echosounder${suffix}_link">
+            <sensor type="ray" name="echosounder_{suffix}">
+                <pose>0 0 0 0 0 0</pose>
+                <visualize>false</visualize>
+                <update_rate>${update_rate}</update_rate>
+                <ray>
+                    <scan>
+                        <horizontal>
+                            <samples>1</samples>
+                            <resolution>1</resolution>
+                            <min_angle>-0.087</min_angle>
+                            <max_angle>0.087</max_angle>
+                        </horizontal>
+                    </scan>
+                    <range>
+                        <min>0.25</min>
+                        <max>150.0</max>
+                        <resolution>0.01</resolution>
+                    </range>
+                    <noise>
+                        <type>gaussian</type>
+                        <mean>0.0</mean>
+                        <stddev>0.01</stddev>
+                    </noise>
+                </ray>
+
+                <plugin name="gazebo_ros_echosounder${suffix}_plugin" filename="libgazebo_ros_ray_sensor.so">
+                    <ros>
+                        <namespace>${namespace}</namespace>
+                        <remapping>~/out:=${topic}</remapping>
+                    </ros>
+                    <output_type>sensor_msgs/Range</output_type>
+                    <radiation_type>ultrasound</radiation_type>
+                </plugin>
+            </sensor>
+        </gazebo>
+    </xacro:macro>
+</robot>

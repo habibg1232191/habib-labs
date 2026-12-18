@@ -1,0 +1,137 @@
+<?xml version="1.0" ?>
+<sdf version="1.5">
+  <model name="pool_model">
+    <static>true</static>
+
+    <link name="bottom">
+      <visual name="box">
+        <pose>0 0 -14 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>250 100 0.01</size>
+          </box>
+        </geometry>
+      </visual>
+      <collision name="box">
+        <pose>0 0 -14 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>250 100 0.01</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wall_1">
+      <visual name="box">
+        <pose>125 0 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.01 100 15</size>
+          </box>
+        </geometry>
+      </visual>
+      <collision name="box">
+        <pose>125 0 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.01 100 15</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wall_2">
+      <visual name="box">
+        <pose>-125 0 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.01 100 15</size>
+          </box>
+        </geometry>
+      </visual>
+      <collision name="box">
+        <pose>-125 0 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.01 100 15</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wall_3">
+      <visual name="box">
+        <pose>0 50 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>250 0.01 15</size>
+          </box>
+        </geometry>
+      </visual>
+      <collision name="box">
+        <pose>0 50 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>250 0.01 15</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="wall_4">
+      <visual name="box">
+        <pose>0 -50 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>250 0.01 15</size>
+          </box>
+        </geometry>
+      </visual>
+      <collision name="box">
+        <pose>0 -50 -7 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>250 0.01 15</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="pool_link">
+      <visual name="pool_surface">
+        <pose>0 0 0 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file://media/models/sea_surface_1000m_x_1000m.dae</uri>
+            <scale>0.25 0.1 0.1</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <uri>file://media/materials/scripts/waves.material</uri>
+            <name>UUVSimulator/SimpleWaves</name>
+          </script>
+        </material>
+      </visual>
+
+      <visual name="water_below">
+        <pose>0 0 0 1.5707 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <mesh>
+            <uri>file://media/models/empty_pool.obj</uri>
+            <scale>0.01 0.01 0.01</scale>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <uri>file://media/materials/scripts/water.material</uri>
+            <name>UUVSimulator/StaticWater</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

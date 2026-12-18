@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<launch>
+  <include file="$(find-pkg-share uuv_teleop)/launch/uuv_teleop.launch">
+    <arg name="uuv_name" value="waterstrider"/>
+    <arg name="joy_id" value="0"/>
+    <arg name="output_topic" value="twist_command"/>
+    <arg name="message_type" value="twist"/>
+
+    <arg name="gain_roll" value="0.0"/>
+    <arg name="gain_pitch" value="1.0"/>
+    <arg name="gain_yaw" value="0.6"/>
+    <arg name="gain_x" value="1.0"/>
+    <arg name="gain_y" value="1.0"/>
+    <arg name="gain_z" value="1.0"/>
+  </include>
+</launch>

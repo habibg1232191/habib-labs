@@ -1,0 +1,13 @@
+parameter,value
+mode,pid
+side_length,2.0
+lookahead,0.85
+position_tolerance,0.22
+heading_tolerance_deg,4.0
+cruise_speed,0.55
+settle_time,0.6
+leg_timeout,90.0
+turn_timeout,60.0
+limit_x,11.75
+limit_y,4.4
+baseline_effort,1.0

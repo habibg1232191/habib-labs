@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package format="3">
+  <name>smtupool</name>
+  <version>0.6.1</version>
+  <description>The smtupool package</description>
+
+  <maintainer email="seawolfy60@gmail.com">Arina Aleevskaia</maintainer>
+
+
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>gazebo_ros</depend>
+
+
+  <exec_depend>launch_xml</exec_depend>
+  <exec_depend>plankton_utils</exec_depend>
+  <exec_depend>uuv_assistants</exec_depend>
+  <exec_depend>uuv_world_ros_plugins</exec_depend>
+
+  <export>
+    <gazebo_ros gazebo_media_path="${prefix}" gazebo_model_path="${prefix}/models" />
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

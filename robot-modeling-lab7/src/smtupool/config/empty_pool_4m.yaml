@@ -1,0 +1,24 @@
+publish_world_models:
+    ros__parameters:
+        meshes:
+            seafloor:
+                plane: [0.25, 0.10, 0.1]
+                pose:
+                    position: [0.0, 0.0, -4.0]
+            north:
+                plane: [0.1, 0.10, 10.0]
+                pose:
+                    position: [0.125, 0.0, -5.0]
+            south:
+                plane: [0.1, 0.10, 10.0]
+                pose:
+                    position: [-0.125, 0.0, -5.0]
+            west:
+                plane: [0.25, 0.1, 10.0]
+                pose:
+                    position: [0., -0.5, -5.0]
+            east:
+                plane: [0.25, 0.1, 10.0]
+                pose:
+                    position: [0., 0.5, -5.0]
+

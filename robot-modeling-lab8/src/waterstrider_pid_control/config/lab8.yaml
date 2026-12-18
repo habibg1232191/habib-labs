@@ -1,0 +1,21 @@
+/lab8/heading_pid:
+  ros__parameters:
+    kp: 2.8
+    ki: 0.12
+    kd: 1.1
+    clamp: 1.65
+    angular: true
+    inverted: false
+
+/lab8/hexagon_controller:
+  ros__parameters:
+    lookahead: 0.85
+    position_tolerance: 0.22
+    heading_tolerance_deg: 4.0
+    cruise_speed: 0.55
+    settle_time: 0.60
+    leg_timeout: 90.0
+    turn_timeout: 60.0
+    limit_x: 11.75
+    limit_y: 4.4
+    baseline_effort: 1.0

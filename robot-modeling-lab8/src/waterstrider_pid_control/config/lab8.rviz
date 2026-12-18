@@ -1,0 +1,76 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Cell Size: 1
+      Plane Cell Count: 26
+      Reference Frame: <Fixed Frame>
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: false
+    - Class: rviz_default_plugins/RobotModel
+      Enabled: true
+      Name: RobotModel
+      Description Source: Topic
+      Description Topic:
+        Value: /waterstrider/robot_description
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+      Visual Enabled: true
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Desired Path
+      Color: 42; 116; 255
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.045
+      Topic:
+        Value: /lab8/hexagon_controller/desired_path
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Path
+      Enabled: true
+      Name: Actual Path
+      Color: 255; 134; 48
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.025
+      Topic:
+        Value: /lab8/hexagon_controller/actual_path
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+  Enabled: true
+  Global Options:
+    Fixed Frame: world
+    Background Color: 36; 39; 45
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Scale: 66
+      Target Frame: <Fixed Frame>
+      X: -1
+      Y: -1.73
+Window Geometry:
+  Width: 1200
+  Height: 800

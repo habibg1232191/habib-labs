@@ -1,0 +1,8 @@
+<launch>
+    <arg name="timeout" />
+
+    <node name="simulation_timeout" pkg="uuv_assistants" exec="set_simulation_timer.py" on_exit="shutdown"
+          output="screen">
+        <param name="timeout" value="$(var timeout)"/>
+    </node>
+</launch>

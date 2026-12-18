@@ -1,0 +1,348 @@
+<?xml version="1.0" ?>
+<sdf version="1.5">
+  <model name="buoys_for_pool_4m">
+    <static>true</static>
+
+    <link name="yellow_buoy_1">
+      <visual name="sphere">
+        <pose>0 -1.0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>1 1 0 1</ambient>
+          <diffuse>1 1 0 1</diffuse>
+          <specular>1 1 0 1</specular>
+          <emissive>0.2 0.2 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="sphere">
+        <pose>0 -1.0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="yellow_buoy_2">
+      <visual name="sphere">
+        <pose>0 1.0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>1 1 0 1</ambient>
+          <diffuse>1 1 0 1</diffuse>
+          <specular>1 1 0 1</specular>
+          <emissive>0.2 0.2 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="sphere">
+        <pose>0 1.0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="blue_buoy_1">
+      <visual name="sphere">
+        <pose>4.0 0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>0 0.59 0.86 1</ambient>
+          <diffuse>0 0.59 0.86 1</diffuse>
+          <specular>0 0.59 0.86 1</specular>
+          <emissive>0 0 0.2 1</emissive>
+        </material>
+      </visual>
+      <collision name="sphere">
+        <pose>4.0 0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="blue_buoy_2">
+      <visual name="sphere">
+        <pose>6.0 0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>0 0.59 0.86 1</ambient>
+          <diffuse>0 0.59 0.86 1</diffuse>
+          <specular>0 0.59 0.86 1</specular>
+          <emissive>0 0 0.2 1</emissive>
+        </material>
+      </visual>
+      <collision name="sphere">
+        <pose>6.0 0 0.1 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.23</radius>
+          </sphere>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="gate_1">
+      <visual name="box">
+        <pose>-5.0 -2.0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.05 0.05</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0 0 0 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="box">
+        <pose>-5.0 -2.0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.05 0.05</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="gate_2">
+      <visual name="box">
+        <pose>-5.0 -4.0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.05 0.05</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0 0 0 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="box">
+        <pose>-5.0 -4.0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.05 0.05</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="gate_3">
+      <visual name="box">
+        <pose>-5.0 -6.0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.05 0.05</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0 0 0 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="box">
+        <pose>-5.0 -6.0 0 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.5 0.05 0.05</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="red_circle">
+      <visual name="cylinder">
+        <pose>2.0 -2.5 -4.0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.5</radius>
+            <length>0.01</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>1 0 0 1</ambient>
+          <diffuse>1 0 0 1</diffuse>
+          <specular>1 0 0 1</specular>
+          <emissive>0.2 0 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="cylinder">
+        <pose>2.0 -2.5 -4.0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.5</radius>
+            <length>0.0001</length>
+          </cylinder>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="black_circle">
+      <visual name="cylinder">
+        <pose>4.0 -2.5 0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.5</radius>
+            <length>0.005</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0 0 0 1</ambient>
+          <diffuse>0 0 0 1</diffuse>
+          <specular>0 0 0 1</specular>
+          <emissive>0 0 0 1</emissive>
+        </material>
+      </visual>
+      <collision name="cylinder">
+        <pose>4.0 -2.5 -4.0 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.5</radius>
+            <length>0.0001</length>
+          </cylinder>
+        </geometry>
+      </collision>
+    </link>
+
+    <link name="banners">
+      <visual name="recycle_banner">
+        <pose>-5.745 -3.0 0.3 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>0.0001 0.3 0.3</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>file://media/materials/scripts/recycle.material</uri>
+            <name>RecycleImage</name>
+          </script>
+        </material>
+      </visual>
+
+      <visual name="trash_banner">
+        <pose>-5.745 -5.0 0.3 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>0.0001 0.3 0.3</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>file://media/materials/scripts/trash.material</uri>
+            <name>TrashImage</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+
+    <link name="balls">
+      <visual name="red_ball">
+        <pose>-5.3 -4.3 -0.002 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.035</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>1 0 0 1</ambient>
+          <diffuse>1 0 0 1</diffuse>
+          <specular>1 0 0 1</specular>
+          <emissive>0.2 0 0 1</emissive>
+        </material>
+      </visual>
+
+      <visual name="green_ball">
+        <pose>-5.2 -5.6 -0.002 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.035</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>0 1 0 1</ambient>
+          <diffuse>0 1 0 1</diffuse>
+          <specular>0 1 0 1</specular>
+          <emissive>0 0.2 0 1</emissive>
+        </material>
+      </visual>
+
+      <visual name="blue_ball">
+        <pose>-4.9 -4.7 -0.002 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.035</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>0 0 1 1</ambient>
+          <diffuse>0 0 1 1</diffuse>
+          <specular>0 0 1 1</specular>
+          <emissive>0 0 0.2 1</emissive>
+        </material>
+      </visual>
+
+      <visual name="orange_ball">
+        <pose>-4.5 -4.5 -0.002 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.035</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>1 0.55 0 1</ambient>
+          <diffuse>1 0.55 0 1</diffuse>
+          <specular>1 0.55 0 1</specular>
+          <emissive>0.2 0.1 0 1</emissive>
+        </material>
+      </visual>
+
+      <visual name="yellow_ball">
+        <pose>-4.7 -5.7 -0.002 0 0 0</pose>
+        <geometry>
+          <sphere>
+            <radius>0.035</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>1 1 0 1</ambient>
+          <diffuse>1 1 0 1</diffuse>
+          <specular>1 1 0 1</specular>
+          <emissive>0.2 0.2 0 1</emissive>
+        </material>
+      </visual>
+
+    </link>
+
+  </model>
+</sdf>
