@@ -2,12 +2,16 @@
 
 **Гиличов Х.Ш.**
 
-| Работа | Задание | Отчёт |
+| Работа | Задание | Отчёт PDF |
 | --- | --- | --- |
 | [№5](robot-modeling-lab5/) | Ручное построение буквы «К» | [PDF](robot-modeling-lab5/report/Lab5_Variant9.pdf) |
 | [№6](robot-modeling-lab6/) | Автономное построение дома | [PDF](robot-modeling-lab6/report/Lab6_Variant9.pdf) |
 | [№7](robot-modeling-lab7/) | Управление катамараном Waterstrider | [PDF](robot-modeling-lab7/report/Lab7_Variant9.pdf) |
 | [№8](robot-modeling-lab8/) | Правильный шестиугольник с PID-регулятором | [PDF](robot-modeling-lab8/report/Lab8_Variant9.pdf) |
+
+## Отчёты и результаты
+
+PDF-отчёты и DOCX-файлы находятся в папке `report/` каждого проекта. Откройте нужный PDF по ссылкам в таблице выше. Результаты эксперимента №8 доступны в `robot-modeling-lab8/results/`.
 
 ## Запуск в Ubuntu с ROS 2
 
@@ -34,4 +38,3 @@
 
 [Снимок RViz](robot-modeling-lab8/rviz.png) · [Результаты заезда](robot-modeling-lab8/results/)
 
-За основу взяты [проекты лабораторных работ №5–8](https://github.com/habibg1232191/layla-labs) и [материалы по Gazebo](https://github.com/ASTU-MR/Lesson-4-GazeboBase).
